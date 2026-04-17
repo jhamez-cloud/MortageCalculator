@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="james kekeli">
+    <link rel="stylesheet" href="style.css">
+    <title>Mortgage Calculator</title>
+</head>
+<body>
+    <div class="panel">
+
+        <div class="calculator">
+           <div class="topDiv calculator-divs">
+            <ul id="headings">
+                <li class="heading">Mortgage Calculator</li>
+                <li class="clear-all" id="clear">Clear All</li>
+            </ul>
+<!-- -------------------------------------------------------------------------------------------- -->
+            <label for="amount-input">Mortgage Amount</label>
+            <div id="amount-div">
+                <div id="currency">£</div>
+                <input type="number" id="amount-input">
+            </div>
+            <p class="required" style="margin-top: 0.3rem;">This field is required</p>
+<!-- ---------------------------------------------------------------------------------------------- -->
+            <div class="term-rate">
+                <div class="term">
+                    <label for="term-input">Mortgage Term</label>
+                    <div id="term-div">
+                        <input type="number" id="term-input"><div id="years">years</div>
+                    </div><p class="required">This field is required</p>
+                    
+                </div>
+                <div class="rate">
+                    <label for="rate-input">Interest Rate</label>
+                    <div id="percentage-div">
+                        <input type="number" id="rate-input"><div id="percentage">%</div>
+                    </div>
+                    <p class="required">This field is required</p>
+                </div>
+            </div>
+           </div>
+           
+           <div class="bottomDiv calculator-divs">
+                <p class="mortgage-type-text">Mortgage Type</p>
+                <div class="radio-div repayment-input"><input type="radio" class="radio-1" id="repayment-radio" name="radio-group" value="repayment"><p class="radio-text">Repayment</p></div>
+                <div class="radio-div interest-input"><input type="radio" class="radio-2" id="interest-radio" name="radio-group" value="interest-only"><p class="radio-text">Interest Only</p></div>
+                <!-- <p class="required">This field is required</p> -->
+           </div>
+
+           <button id="startApp"><img src="icon-calculator.svg" alt="calculator icon">Calculate Repayments</button>
+        </div>
+
+        <div class="results background"> <!-- results-page is a class here add to div when screen is active -->
+            <img src="illustration-empty.svg" alt="empty state illustration" class="non-active-img">
+            <p class="empty-results">Results Shown Here</p>
+            <p class="instruction">Complete the form and click "calculate Repayments" to see what your monthly repayments would be.</p>
+        </div>
+
+    </div>
+<script src="app.js"></script>
+</body>
+</html>
